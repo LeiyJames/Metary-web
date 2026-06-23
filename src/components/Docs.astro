@@ -1,0 +1,89 @@
+---
+import { BookOpen, Code2, ShieldCheck, Terminal, ArrowRight } from 'lucide-react';
+---
+
+<section id="docs" class="py-28 px-6 bg-white relative border-t border-gray-200/40 z-20">
+  <div class="max-w-7xl mx-auto flex flex-col items-center">
+    
+    {/* Section Header */}
+    <div class="text-center max-w-3xl reveal">
+      <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full border border-black/10 bg-black/[0.02] text-[11px] font-medium tracking-wider text-gray-600 uppercase select-none">
+        <BookOpen class="w-3.5 h-3.5 text-gray-700" /> Documentation
+      </span>
+      <h2 class="text-gray-900 text-3xl sm:text-4xl md:text-5xl font-semibold tracking-tight mt-6 leading-tight">
+        Start building in minutes
+      </h2>
+      <p class="text-gray-600 text-[15px] sm:text-base mt-4 leading-relaxed max-w-2xl mx-auto">
+        Access extensive guides, API references, and pre-audited smart contract templates to accelerate your integration.
+      </p>
+    </div>
+
+    {/* Docs Cards Grid */}
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 mt-20 w-full">
+      {/* Doc 1 */}
+      <div class="group bg-[#F5F5F7] border border-gray-200/50 hover:border-gray-300 rounded-2xl p-6 flex flex-col justify-between transition-all duration-300 hover:shadow-md reveal delay-[100ms]">
+        <div>
+          <div class="w-10 h-10 rounded-lg bg-white border border-gray-200/60 flex items-center justify-center text-gray-800 shadow-sm">
+            <Terminal class="w-5 h-5" />
+          </div>
+          <h3 class="text-gray-900 text-[16px] font-semibold mt-5">Quickstart Guide</h3>
+          <p class="text-gray-500 text-[13px] mt-2 leading-relaxed">
+            Learn the fundamentals, configure your project, and deploy your first contract in under 5 minutes.
+          </p>
+        </div>
+        <a href="/docs/quickstart" class="inline-flex items-center gap-1 text-[13px] font-medium text-gray-900 mt-6 group-hover:text-black transition-colors">
+          Read Guide <ArrowRight class="w-3.5 h-3.5 transition-transform duration-200 group-hover:translate-x-1" />
+        </a>
+      </div>
+
+      {/* Doc 2 */}
+      <div class="group bg-[#F5F5F7] border border-gray-200/50 hover:border-gray-300 rounded-2xl p-6 flex flex-col justify-between transition-all duration-300 hover:shadow-md reveal delay-[200ms]">
+        <div>
+          <div class="w-10 h-10 rounded-lg bg-white border border-gray-200/60 flex items-center justify-center text-gray-800 shadow-sm">
+            <Code2 class="w-5 h-5" />
+          </div>
+          <h3 class="text-gray-900 text-[16px] font-semibold mt-5">API Reference</h3>
+          <p class="text-gray-500 text-[13px] mt-2 leading-relaxed">
+            Detailed endpoints, rate limits, and client SDK libraries for JavaScript, Python, and Rust.
+          </p>
+        </div>
+        <a href="/docs/api" class="inline-flex items-center gap-1 text-[13px] font-medium text-gray-900 mt-6 group-hover:text-black transition-colors">
+          View Endpoints <ArrowRight class="w-3.5 h-3.5 transition-transform duration-200 group-hover:translate-x-1" />
+        </a>
+      </div>
+
+      {/* Doc 3 */}
+      <div class="group bg-[#F5F5F7] border border-gray-200/50 hover:border-gray-300 rounded-2xl p-6 flex flex-col justify-between transition-all duration-300 hover:shadow-md reveal delay-[300ms]">
+        <div>
+          <div class="w-10 h-10 rounded-lg bg-white border border-gray-200/60 flex items-center justify-center text-gray-800 shadow-sm">
+            <ShieldCheck class="w-5 h-5" />
+          </div>
+          <h3 class="text-gray-900 text-[16px] font-semibold mt-5">Smart Contracts</h3>
+          <p class="text-gray-500 text-[13px] mt-2 leading-relaxed">
+            Explore and deploy pre-audited contract architectures for token governance and multi-chain bridging.
+          </p>
+        </div>
+        <a href="/docs/contracts" class="inline-flex items-center gap-1 text-[13px] font-medium text-gray-900 mt-6 group-hover:text-black transition-colors">
+          View Contracts <ArrowRight class="w-3.5 h-3.5 transition-transform duration-200 group-hover:translate-x-1" />
+        </a>
+      </div>
+
+      {/* Doc 4 */}
+      <div class="group bg-[#F5F5F7] border border-gray-200/50 hover:border-gray-300 rounded-2xl p-6 flex flex-col justify-between transition-all duration-300 hover:shadow-md reveal delay-[400ms]">
+        <div>
+          <div class="w-10 h-10 rounded-lg bg-white border border-gray-200/60 flex items-center justify-center text-gray-800 shadow-sm">
+            <BookOpen class="w-5 h-5" />
+          </div>
+          <h3 class="text-gray-900 text-[16px] font-semibold mt-5">SDKs & Tooling</h3>
+          <p class="text-gray-500 text-[13px] mt-2 leading-relaxed">
+            Integrate custom React hooks, node clients, and modular wallet adaptors into your frontend.
+          </p>
+        </div>
+        <a href="/docs/sdks" class="inline-flex items-center gap-1 text-[13px] font-medium text-gray-900 mt-6 group-hover:text-black transition-colors">
+          Explore SDKs <ArrowRight class="w-3.5 h-3.5 transition-transform duration-200 group-hover:translate-x-1" />
+        </a>
+      </div>
+    </div>
+
+  </div>
+</section>

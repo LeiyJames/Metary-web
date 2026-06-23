@@ -1,0 +1,108 @@
+---
+import '../styles/global.css';
+import BackToTop from '../components/BackToTop.tsx';
+---
+
+<html lang="en" class="bg-[#F5F5F7] scroll-smooth">
+  <head>
+    <meta charset="utf-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Privacy Policy — Metary</title>
+    <meta name="description" content="Read the Privacy Policy for Metary decentralized tools and Web3 infrastructure." />
+  </head>
+  <body class="bg-[#F5F5F7] text-gray-900 min-h-screen py-16 px-6 relative">
+    
+    {/* Floating Return Button */}
+    <a 
+      href="/" 
+      class="fixed top-6 left-6 inline-flex items-center gap-2 text-[12px] font-medium text-gray-500 hover:text-black bg-white/80 backdrop-blur border border-gray-200/50 px-3 py-1.5 rounded-full shadow-sm transition-all duration-200 z-50"
+    >
+      <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+        <line x1="19" y1="12" x2="5" y2="12"></line>
+        <polyline points="12 19 5 12 12 5"></polyline>
+      </svg>
+      Back to Home
+    </a>
+
+    <div class="max-w-[720px] mx-auto flex flex-col gap-8 mt-6">
+      {/* Header */}
+      <div class="flex flex-col gap-3">
+        <a href="/" class="flex items-center gap-2 group select-none w-fit">
+          <svg class="w-5 h-5 text-black transition-transform duration-300 group-hover:rotate-12" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M4 6H8L12 12L16 6H20L15 15L12 11L9 15L4 6Z" fill="currentColor" fillRule="evenodd" clipRule="evenodd"/>
+            <circle cx="12" cy="18" r="2" fill="currentColor"/>
+          </svg>
+          <span class="text-[15px] font-bold text-black tracking-tight">Metary</span>
+        </a>
+        <h1 class="text-3xl font-semibold tracking-tight text-gray-950 mt-2">Privacy Policy</h1>
+        <p class="text-gray-500 text-[13px]">Last updated: June 23, 2026</p>
+      </div>
+
+      {/* Document Card */}
+      <div class="bg-white border border-gray-200/60 rounded-[28px] p-8 md:p-10 shadow-[0_20px_50px_rgba(0,0,0,0.03)] prose prose-gray max-w-none">
+        <div class="flex flex-col gap-6 text-[14.5px] leading-relaxed text-gray-700">
+          
+          <section class="flex flex-col gap-2">
+            <h2 class="text-[18px] font-semibold text-gray-950">1. Information We Collect</h2>
+            <p>
+              We collect information to provide better services to all our users. The types of information we collect include:
+            </p>
+            <ul class="list-disc pl-5 flex flex-col gap-1.5 mt-1">
+              <li><strong>Account Information:</strong> Name, email address, password, and preferences when you register.</li>
+              <li><strong>Web3 Wallet Address:</strong> We may associate your public cryptographic wallet addresses with your profile.</li>
+              <li><strong>Usage Data:</strong> API requests, interaction timestamps, page views, and client IP addresses for network integrity monitoring.</li>
+            </ul>
+          </section>
+
+          <hr class="border-gray-100" />
+
+          <section class="flex flex-col gap-2">
+            <h2 class="text-[18px] font-semibold text-gray-950">2. How We Use Information</h2>
+            <p>
+              We use the collected information to operate, maintain, protect, and improve our Services, to develop new solutions, and to protect Metary and our users. For example, your email address is used to send security notices and release logs. Wallet addresses are checked for signature verification.
+            </p>
+          </section>
+
+          <hr class="border-gray-100" />
+
+          <section class="flex flex-col gap-2">
+            <h2 class="text-[18px] font-semibold text-gray-950">3. Blockchain Data Transparency</h2>
+            <p>
+              Please note that your public blockchain transactions, wallet address associations, and decentralized voting activities are recorded publicly on decentralized Ledgers. Blockchain records are permanent and open to inspection by anyone; we cannot delete or modify data stored directly on-chain.
+            </p>
+          </section>
+
+          <hr class="border-gray-100" />
+
+          <section class="flex flex-col gap-2">
+            <h2 class="text-[18px] font-semibold text-gray-950">4. Sharing and Disclosure</h2>
+            <p>
+              We do not share your private personal information with third parties, advertisers, or corporate entities, except to comply with legal compliance orders, protect protocol safety, or prevent systemic fraud.
+            </p>
+          </section>
+
+          <hr class="border-gray-100" />
+
+          <section class="flex flex-col gap-2">
+            <h2 class="text-[18px] font-semibold text-gray-950">5. Security of Information</h2>
+            <p>
+              We implement industry-standard cryptographic practices and access controls to secure our databases. However, no database transmission over the internet can be guaranteed as 100% secure. You are responsible for keeping your wallet secret keys and passwords protected.
+            </p>
+          </section>
+
+          <hr class="border-gray-100" />
+
+          <section class="flex flex-col gap-2">
+            <h2 class="text-[18px] font-semibold text-gray-950">6. Contact Us</h2>
+            <p>
+              If you have any questions or feedback regarding this Privacy Policy or our data management operations, please contact our support desk at support@metary.com.
+            </p>
+          </section>
+
+        </div>
+      </div>
+    </div>
+    <BackToTop client:load />
+  </body>
+</html>

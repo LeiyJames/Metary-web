@@ -1,0 +1,111 @@
+---
+import '../../styles/global.css';
+import BackToTop from '../../components/BackToTop.tsx';
+
+const governanceContractCode = `// SPDX-License-Identifier: MIT
+pragma solidity ^0.8.20;
+
+import "@openzeppelin/contracts/governance/Governor.sol";
+
+contract MetaryGovernor is Governor {
+    function castVoteWithSig(
+        uint256 proposalId, 
+        uint8 support, 
+        uint8 v, 
+        bytes32 r, 
+        bytes32 s
+    ) public returns (uint256) {
+        // Verification logic
+    }
+}`;
+
+const tokenContractCode = `import "@openzeppelin/contracts/token/ERC20/extensions/ERC20Votes.sol";
+
+contract MetaryToken is ERC20Votes {
+    constructor() ERC20("Metary Token", "MTR") ERC20Permit("Metary Token") {}
+}`;
+---
+
+<html lang="en" class="bg-[#F5F5F7] scroll-smooth">
+  <head>
+    <meta charset="utf-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Smart Contracts — Metary Docs</title>
+    <meta name="description" content="Access pre-audited smart contracts for token delegation, DAOs, and multi-chain bridge relaying." />
+  </head>
+  <body class="bg-[#F5F5F7] text-gray-900 min-h-screen relative select-none">
+    
+    {/* Floating Return Button */}
+    <a 
+      href="/" 
+      class="fixed top-6 left-6 inline-flex items-center gap-2 text-[12px] font-medium text-gray-500 hover:text-black bg-white/80 backdrop-blur border border-gray-200/50 px-3 py-1.5 rounded-full shadow-sm transition-all duration-200 z-50"
+    >
+      <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+        <line x1="19" y1="12" x2="5" y2="12"></line>
+        <polyline points="12 19 5 12 12 5"></polyline>
+      </svg>
+      Back to Home
+    </a>
+
+    <div class="max-w-7xl mx-auto flex gap-10 pt-24 pb-16 px-6 lg:px-12">
+      
+      {/* Sidebar Navigation */}
+      <aside class="hidden md:flex flex-col gap-6 w-56 shrink-0 sticky top-24 h-fit">
+        <div class="flex items-center gap-2 border-b border-gray-200/60 pb-4">
+          <svg class="w-5 h-5 text-black" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M4 6H8L12 12L16 6H20L15 15L12 11L9 15L4 6Z" fill="currentColor"/>
+            <circle cx="12" cy="18" r="2" fill="currentColor"/>
+          </svg>
+          <span class="text-[14px] font-bold text-black tracking-tight">Metary Docs</span>
+        </div>
+        
+        <nav class="flex flex-col gap-2">
+          <h4 class="text-[11px] font-bold uppercase tracking-wider text-gray-400 px-2 mb-1">Documentation</h4>
+          <a href="/docs/quickstart" class="text-[13px] font-medium text-gray-500 hover:text-black hover:bg-gray-100/50 px-3 py-2 rounded-xl transition-all">Quickstart Guide</a>
+          <a href="/docs/api" class="text-[13px] font-medium text-gray-500 hover:text-black hover:bg-gray-100/50 px-3 py-2 rounded-xl transition-all">API Reference</a>
+          <a href="/docs/contracts" class="text-[13px] font-semibold text-black bg-white border border-gray-200/50 px-3 py-2 rounded-xl shadow-sm transition-all">Smart Contracts</a>
+          <a href="/docs/sdks" class="text-[13px] font-medium text-gray-500 hover:text-black hover:bg-gray-100/50 px-3 py-2 rounded-xl transition-all">SDKs & Tooling</a>
+        </nav>
+      </aside>
+
+      {/* Main Content Area */}
+      <main class="w-full max-w-3xl flex flex-col gap-6">
+        {/* Mobile Horizontal Sub-Navigation */}
+        <div class="flex md:hidden items-center gap-2 overflow-x-auto pb-3 border-b border-gray-200/50 mb-2 select-none scrollbar-none">
+          <a href="/docs/quickstart" class="text-[12px] font-medium whitespace-nowrap px-3 py-1.5 rounded-lg text-gray-500 hover:text-black">Quickstart</a>
+          <a href="/docs/api" class="text-[12px] font-medium whitespace-nowrap px-3 py-1.5 rounded-lg text-gray-500 hover:text-black">API Reference</a>
+          <a href="/docs/contracts" class="text-[12px] font-semibold whitespace-nowrap px-3 py-1.5 rounded-lg bg-white border border-gray-200/60 shadow-sm text-black">Smart Contracts</a>
+          <a href="/docs/sdks" class="text-[12px] font-medium whitespace-nowrap px-3 py-1.5 rounded-lg text-gray-500 hover:text-black">SDKs & Tooling</a>
+        </div>
+
+        <div class="flex flex-col gap-2">
+          <h1 class="text-3xl font-semibold tracking-tight text-gray-950">Smart Contracts</h1>
+          <p class="text-gray-500 text-[14px]">Explore secure, pre-audited Solidity templates built for scaling Web3 platforms.</p>
+        </div>
+
+        <div class="bg-white border border-gray-200/60 rounded-[28px] p-8 md:p-10 shadow-[0_20px_50px_rgba(0,0,0,0.03)] prose prose-gray max-w-none">
+          <div class="flex flex-col gap-6 text-[14.5px] leading-relaxed text-gray-700">
+            
+            <section class="flex flex-col gap-3">
+              <h2 class="text-[18px] font-semibold text-gray-950">GovernanceDAO.sol</h2>
+              <p>Manages community proposal submittals, voting thresholds, checks delegations, and executes transactions via timelocks.</p>
+              <pre class="bg-gray-900 text-gray-100 font-mono text-[12.5px] p-4 rounded-xl overflow-x-auto shadow-inner select-text">{governanceContractCode}</pre>
+            </section>
+
+            <hr class="border-gray-100" />
+
+            <section class="flex flex-col gap-3">
+              <h2 class="text-[18px] font-semibold text-gray-950">MetaryToken.sol</h2>
+              <p>ERC20 voting token equipped with cryptographic signatures (EIP-712 permit) and historic checkpoint delegation tracking.</p>
+              <pre class="bg-gray-900 text-gray-100 font-mono text-[12.5px] p-4 rounded-xl overflow-x-auto shadow-inner select-text">{tokenContractCode}</pre>
+            </section>
+
+          </div>
+        </div>
+      </main>
+
+    </div>
+    <BackToTop client:load />
+  </body>
+</html>

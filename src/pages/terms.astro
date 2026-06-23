@@ -1,0 +1,107 @@
+---
+import '../styles/global.css';
+import BackToTop from '../components/BackToTop.tsx';
+---
+
+<html lang="en" class="bg-[#F5F5F7] scroll-smooth">
+  <head>
+    <meta charset="utf-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Terms of Service — Metary</title>
+    <meta name="description" content="Read the Terms of Service for Metary decentralized tools and Web3 infrastructure." />
+  </head>
+  <body class="bg-[#F5F5F7] text-gray-900 min-h-screen py-16 px-6 relative">
+    
+    {/* Floating Return Button */}
+    <a 
+      href="/" 
+      class="fixed top-6 left-6 inline-flex items-center gap-2 text-[12px] font-medium text-gray-500 hover:text-black bg-white/80 backdrop-blur border border-gray-200/50 px-3 py-1.5 rounded-full shadow-sm transition-all duration-200 z-50"
+    >
+      <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+        <line x1="19" y1="12" x2="5" y2="12"></line>
+        <polyline points="12 19 5 12 12 5"></polyline>
+      </svg>
+      Back to Home
+    </a>
+
+    <div class="max-w-[720px] mx-auto flex flex-col gap-8 mt-6">
+      {/* Header */}
+      <div class="flex flex-col gap-3">
+        <a href="/" class="flex items-center gap-2 group select-none w-fit">
+          <svg class="w-5 h-5 text-black transition-transform duration-300 group-hover:rotate-12" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M4 6H8L12 12L16 6H20L15 15L12 11L9 15L4 6Z" fill="currentColor" fillRule="evenodd" clipRule="evenodd"/>
+            <circle cx="12" cy="18" r="2" fill="currentColor"/>
+          </svg>
+          <span class="text-[15px] font-bold text-black tracking-tight">Metary</span>
+        </a>
+        <h1 class="text-3xl font-semibold tracking-tight text-gray-950 mt-2">Terms of Service</h1>
+        <p class="text-gray-500 text-[13px]">Last updated: June 23, 2026</p>
+      </div>
+
+      {/* Document Card */}
+      <div class="bg-white border border-gray-200/60 rounded-[28px] p-8 md:p-10 shadow-[0_20px_50px_rgba(0,0,0,0.03)] prose prose-gray max-w-none">
+        <div class="flex flex-col gap-6 text-[14.5px] leading-relaxed text-gray-700">
+          
+          <section class="flex flex-col gap-2">
+            <h2 class="text-[18px] font-semibold text-gray-950">1. Acceptance of Terms</h2>
+            <p>
+              By accessing or using the Metary platform, application programming interfaces (APIs), smart contracts, or decentralized tools (collectively, the "Services"), you agree to be bound by these Terms of Service. If you do not agree to these terms, do not access or use our Services.
+            </p>
+          </section>
+
+          <hr class="border-gray-100" />
+
+          <section class="flex flex-col gap-2">
+            <h2 class="text-[18px] font-semibold text-gray-950">2. Description of Services</h2>
+            <p>
+              Metary provides Web3 community infrastructure, decentralized voting, multi-chain bridging configurations, and data analytics tools. Some features utilize decentralized blockchain protocols. You acknowledge that blockchain interactions are irreversible and rely on external cryptographic algorithms.
+            </p>
+          </section>
+
+          <hr class="border-gray-100" />
+
+          <section class="flex flex-col gap-2">
+            <h2 class="text-[18px] font-semibold text-gray-950">3. Accounts & Security</h2>
+            <p>
+              If you create an account on Metary, you are responsible for maintaining the confidentiality of your credentials and credentials associated with your Web3 wallets. You are fully responsible for all activities that occur under your account or wallet addresses. You must notify us immediately of any unauthorized use or security breaches.
+            </p>
+          </section>
+
+          <hr class="border-gray-100" />
+
+          <section class="flex flex-col gap-2">
+            <h2 class="text-[18px] font-semibold text-gray-950">4. User Obligations & Restrictions</h2>
+            <p>You agree not to use the Services to:</p>
+            <ul class="list-disc pl-5 flex flex-col gap-1.5 mt-1">
+              <li>Violate any local, national, or international laws, or regulatory compliance standards.</li>
+              <li>Deploy malicious smart contracts, conduct network denial-of-service, or exploit protocol code.</li>
+              <li>Impersonate any person or entity, or falsely state your affiliation with any organization or community.</li>
+              <li>Attempt to reverse-engineer or extract source code from proprietary portions of our system.</li>
+            </ul>
+          </section>
+
+          <hr class="border-gray-100" />
+
+          <section class="flex flex-col gap-2">
+            <h2 class="text-[18px] font-semibold text-gray-950">5. Limitation of Liability</h2>
+            <p>
+              TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, IN NO EVENT SHALL METARY BE LIABLE FOR ANY INDIRECT, PUNITIVE, INCIDENTAL, SPECIAL, CONSEQUENTIAL, OR EXEMPLARY DAMAGES, INCLUDING WITHOUT LIMITATION DAMAGES FOR LOSS OF PROFITS, GOODWILL, USE, DATA, OR CRYPTOGRAPHIC ASSETS arising from your use of the Services.
+            </p>
+          </section>
+
+          <hr class="border-gray-100" />
+
+          <section class="flex flex-col gap-2">
+            <h2 class="text-[18px] font-semibold text-gray-950">6. Amendments to Terms</h2>
+            <p>
+              We reserve the right, at our sole discretion, to modify or replace these Terms at any time. We will provide notification of any modifications by posting the new terms on this page. Your continued use of the Services after modifications constitute acceptance of the updated terms.
+            </p>
+          </section>
+
+        </div>
+      </div>
+    </div>
+    <BackToTop client:load />
+  </body>
+</html>

@@ -1,0 +1,89 @@
+---
+import { Shield, Zap, BarChart3, Users, Cpu, Layers } from 'lucide-react';
+---
+
+<section id="features" class="py-28 px-6 bg-[#F5F5F7] relative border-t border-gray-200/40 z-20">
+  <div class="max-w-7xl mx-auto flex flex-col items-center">
+    {/* Section Header */}
+    <div class="text-center max-w-3xl reveal">
+      <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full border border-black/10 bg-black/[0.02] text-[11px] font-medium tracking-wider text-gray-600 uppercase select-none">
+        <Zap class="w-3.5 h-3.5 text-gray-700" /> Features
+      </span>
+      <h2 class="text-gray-900 text-3xl sm:text-4xl md:text-5xl font-semibold tracking-tight mt-6 leading-tight">
+        Built for the next generation of decentralized teams
+      </h2>
+      <p class="text-gray-600 text-[15px] sm:text-base mt-4 leading-relaxed max-w-2xl mx-auto">
+        Empower your community with Web3-native infrastructure designed to handle massive scale with minimal friction.
+      </p>
+    </div>
+
+    {/* Features Grid */}
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 mt-20 w-full">
+      {/* Feature 1 */}
+      <div class="group relative bg-white border border-gray-200/60 hover:border-gray-300 hover:bg-gray-50/30 rounded-2xl p-8 transition-all duration-300 hover:-translate-y-1 shadow-[0_10px_30px_-15px_rgba(0,0,0,0.05)] hover:shadow-[0_20px_40px_-15px_rgba(0,0,0,0.08)] reveal delay-[100ms]">
+        <div class="w-12 h-12 rounded-xl bg-gray-100 border border-gray-200/50 flex items-center justify-center text-gray-800 transition-transform duration-300 group-hover:scale-110">
+          <Shield class="w-6 h-6" />
+        </div>
+        <h3 class="text-gray-900 text-[18px] font-semibold mt-6">Decentralized Scale</h3>
+        <p class="text-gray-600 text-[14px] mt-2.5 leading-relaxed">
+          Robust, decentralized consensus mechanisms designed specifically to scale with your community's rapid growth.
+        </p>
+      </div>
+
+      {/* Feature 2 */}
+      <div class="group relative bg-white border border-gray-200/60 hover:border-gray-300 hover:bg-gray-50/30 rounded-2xl p-8 transition-all duration-300 hover:-translate-y-1 shadow-[0_10px_30px_-15px_rgba(0,0,0,0.05)] hover:shadow-[0_20px_40px_-15px_rgba(0,0,0,0.08)] reveal delay-[200ms]">
+        <div class="w-12 h-12 rounded-xl bg-gray-100 border border-gray-200/50 flex items-center justify-center text-gray-800 transition-transform duration-300 group-hover:scale-110">
+          <Cpu class="w-6 h-6" />
+        </div>
+        <h3 class="text-gray-900 text-[18px] font-semibold mt-6">Seamless Web3 Infra</h3>
+        <p class="text-gray-600 text-[14px] mt-2.5 leading-relaxed">
+          Integrate wallets, smart contracts, and decentralized data storage systems with standard REST and GraphQL APIs.
+        </p>
+      </div>
+
+      {/* Feature 3 */}
+      <div class="group relative bg-white border border-gray-200/60 hover:border-gray-300 hover:bg-gray-50/30 rounded-2xl p-8 transition-all duration-300 hover:-translate-y-1 shadow-[0_10px_30px_-15px_rgba(0,0,0,0.05)] hover:shadow-[0_20px_40px_-15px_rgba(0,0,0,0.08)] reveal delay-[300ms]">
+        <div class="w-12 h-12 rounded-xl bg-gray-100 border border-gray-200/50 flex items-center justify-center text-gray-800 transition-transform duration-300 group-hover:scale-110">
+          <BarChart3 class="w-6 h-6" />
+        </div>
+        <h3 class="text-gray-900 text-[18px] font-semibold mt-6">On-chain Analytics</h3>
+        <p class="text-gray-600 text-[14px] mt-2.5 leading-relaxed">
+          Monitor protocol activity, community engagement, and gas-fee optimization charts updated directly in real time.
+        </p>
+      </div>
+
+      {/* Feature 4 */}
+      <div class="group relative bg-white border border-gray-200/60 hover:border-gray-300 hover:bg-gray-50/30 rounded-2xl p-8 transition-all duration-300 hover:-translate-y-1 shadow-[0_10px_30px_-15px_rgba(0,0,0,0.05)] hover:shadow-[0_20px_40px_-15px_rgba(0,0,0,0.08)] reveal delay-[100ms]">
+        <div class="w-12 h-12 rounded-xl bg-gray-100 border border-gray-200/50 flex items-center justify-center text-gray-800 transition-transform duration-300 group-hover:scale-110">
+          <Users class="w-6 h-6" />
+        </div>
+        <h3 class="text-gray-900 text-[18px] font-semibold mt-6">Governance Portal</h3>
+        <p class="text-gray-600 text-[14px] mt-2.5 leading-relaxed">
+          Initialize decentralized proposal mechanisms, run gasless polling, and verify signature counts transparently.
+        </p>
+      </div>
+
+      {/* Feature 5 */}
+      <div class="group relative bg-white border border-gray-200/60 hover:border-gray-300 hover:bg-gray-50/30 rounded-2xl p-8 transition-all duration-300 hover:-translate-y-1 shadow-[0_10px_30px_-15px_rgba(0,0,0,0.05)] hover:shadow-[0_20px_40px_-15px_rgba(0,0,0,0.08)] reveal delay-[200ms]">
+        <div class="w-12 h-12 rounded-xl bg-gray-100 border border-gray-200/50 flex items-center justify-center text-gray-800 transition-transform duration-300 group-hover:scale-110">
+          <Layers class="w-6 h-6" />
+        </div>
+        <h3 class="text-gray-900 text-[18px] font-semibold mt-6">Multi-chain Bridging</h3>
+        <p class="text-gray-600 text-[14px] mt-2.5 leading-relaxed">
+          Transfer state, message packets, and liquidity tokens across multiple EVM and non-EVM blockchains effortlessly.
+        </p>
+      </div>
+
+      {/* Feature 6 */}
+      <div class="group relative bg-white border border-gray-200/60 hover:border-gray-300 hover:bg-gray-50/30 rounded-2xl p-8 transition-all duration-300 hover:-translate-y-1 shadow-[0_10px_30px_-15px_rgba(0,0,0,0.05)] hover:shadow-[0_20px_40px_-15px_rgba(0,0,0,0.08)] reveal delay-[300ms]">
+        <div class="w-12 h-12 rounded-xl bg-gray-100 border border-gray-200/50 flex items-center justify-center text-gray-800 transition-transform duration-300 group-hover:scale-110">
+          <Zap class="w-6 h-6" />
+        </div>
+        <h3 class="text-gray-900 text-[18px] font-semibold mt-6">Instant Verification</h3>
+        <p class="text-gray-600 text-[14px] mt-2.5 leading-relaxed">
+          Verify digital credentials, wallets, and user sign-in statements using zero-knowledge proofs under 50ms.
+        </p>
+      </div>
+    </div>
+  </div>
+</section>

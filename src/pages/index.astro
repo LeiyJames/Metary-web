@@ -1,0 +1,59 @@
+---
+import '../styles/global.css';
+import Hero from '../components/Hero.astro';
+import Features from '../components/Features.astro';
+import Pricing from '../components/Pricing.tsx';
+import Docs from '../components/Docs.astro';
+import Community from '../components/Community.astro';
+import Footer from '../components/Footer.astro';
+import BackToTop from '../components/BackToTop.tsx';
+---
+
+<html lang="en" class="scroll-smooth">
+	<head>
+		<meta charset="utf-8" />
+		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<meta name="generator" content={Astro.generator} />
+		<title>Metary — Scale with Decentralized Tools</title>
+		<meta name="description" content="Empower your community with decentralized tools that scale, seamless Web3 infrastructure for forward-thinking teams." />
+	</head>
+	<body class="bg-[#050505] text-white min-h-screen">
+		<main>
+			<Hero />
+			<Features />
+			<Pricing client:load />
+			<Docs />
+			<Community />
+			<Footer />
+		</main>
+		<BackToTop client:load />
+
+		<script>
+			// Setup IntersectionObserver for scroll reveal animations
+			const setupRevealObserver = () => {
+				const observerOptions = {
+					threshold: 0.05,
+					rootMargin: '0px 0px -60px 0px'
+				};
+
+				const observer = new IntersectionObserver((entries) => {
+					entries.forEach((entry) => {
+						if (entry.isIntersecting) {
+							entry.target.classList.add('reveal-active');
+						} else {
+							// Remove class when out of view so it animates when scrolling up/down
+							entry.target.classList.remove('reveal-active');
+						}
+					});
+				}, observerOptions);
+
+				const revealElements = document.querySelectorAll('.reveal');
+				revealElements.forEach((el) => observer.observe(el));
+			};
+
+			// Run immediately on page load
+			setupRevealObserver();
+		</script>
+	</body>
+</html>
